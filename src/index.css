@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+* {
+  font-family: 'Noto Sans KR', system-ui, -apple-system, sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #0D0D1A;
+  min-height: 100dvh;
+}
+
+#root {
+  min-height: 100dvh;
+}
